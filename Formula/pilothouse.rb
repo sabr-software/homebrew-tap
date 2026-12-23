@@ -5,23 +5,23 @@
 class Pilothouse < Formula
   desc "One inbox for every coding agent — rules before every tool call, approvals from your phone"
   homepage "https://pilothouse.dev"
-  version "0.4.20"
+  version "0.4.21"
   license "Apache-2.0"
 
   depends_on "terminal-notifier" if OS.mac?
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/sabr-software/pilothouse/releases/download/v0.4.20/pilothouse_0.4.20_darwin_amd64.tar.gz"
-      sha256 "fb6ee190f34601c001147141a9c583ae0ef39d36fd8997e9aad3b9403b94a9a3"
+      url "https://github.com/sabr-software/pilothouse/releases/download/v0.4.21/pilothouse_0.4.21_darwin_amd64.tar.gz"
+      sha256 "66a7120f8eef3ab9dcca1dd9322446e58eb67ec17631af830b65b794cf48483f"
 
       define_method(:install) do
         bin.install "pilothouse"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/sabr-software/pilothouse/releases/download/v0.4.20/pilothouse_0.4.20_darwin_arm64.tar.gz"
-      sha256 "52964d59f6306a45abd134ba6a2fef6ec554d0fecf2893ff4b279ffb803716ab"
+      url "https://github.com/sabr-software/pilothouse/releases/download/v0.4.21/pilothouse_0.4.21_darwin_arm64.tar.gz"
+      sha256 "e01df2cfa51ee71172df9285f1dcdeaaf03a4b42c6c9a42f811dc5408201d203"
 
       define_method(:install) do
         bin.install "pilothouse"
@@ -31,15 +31,15 @@ class Pilothouse < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sabr-software/pilothouse/releases/download/v0.4.20/pilothouse_0.4.20_linux_amd64.tar.gz"
-      sha256 "a4d7883ce70a9d95bd411294751a831b85db2128ece1dc3d22cae3c3b6d4abae"
+      url "https://github.com/sabr-software/pilothouse/releases/download/v0.4.21/pilothouse_0.4.21_linux_amd64.tar.gz"
+      sha256 "28e7556d0dd3188dba1aeb39e648f83e6749af99045192eaad3bf8c35ba3b612"
       define_method(:install) do
         bin.install "pilothouse"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sabr-software/pilothouse/releases/download/v0.4.20/pilothouse_0.4.20_linux_arm64.tar.gz"
-      sha256 "cb0972bca27902a5d09b96a8a9687a2ab2c14949fd6a83aa0bd8dffe8454fc07"
+      url "https://github.com/sabr-software/pilothouse/releases/download/v0.4.21/pilothouse_0.4.21_linux_arm64.tar.gz"
+      sha256 "fc7d7c6ee2f7a977421d65f617d9a1a1508925e1a25b043fadcaa03d4894553f"
       define_method(:install) do
         bin.install "pilothouse"
       end
